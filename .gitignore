@@ -1,0 +1,7 @@
+results/
+__pycache__/
+*.pyc
+*.docx
+tmp_*.py
+tmp_*.txt
+.DS_Store
